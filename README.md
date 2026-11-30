@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Randima Edussuriya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=500&color=00FFFF&center=true&vCenter=true&width=500&lines=Full+Stack+Web+Developer;MERN+Stack+%7C+MySQL;Problem+Solver+%7C+AI+Enthusiast+" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=500&color=00FFFF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+%7C+MySQL;Problem+Solver+%7C+AI+Enthusiast+" alt="Typing SVG" />
 </p>
 
 ---
