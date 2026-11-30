@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-- 🎓 IT Undergraduate pursuing a Bachelor of Information Technology (BIT) at the University of Moratuwa.
+- 🎓 IT Graduate with a Bachelor of Information Technology (BIT) from the University of Moratuwa.
 - 💡 Passionate about building secure, user-friendly, and scalable software solutions.
 - 🚀 Continuously learning, experimenting, and improving my development skills.
 
